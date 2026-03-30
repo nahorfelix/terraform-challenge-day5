@@ -1,0 +1,4 @@
+# Day 5 is mostly docs; ignore any local lab state if you copy .tf files here later
+.terraform/
+*.tfstate
+*.tfstate.*
